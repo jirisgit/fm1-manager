@@ -1,0 +1,10 @@
+{
+  "name": "fm1-suite",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local firmware, preset and backup manager for the M-VAVE FM-1",
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.mjs --open", "serve": "node server.mjs", "test": "node --test test/*.test.mjs" }
+}
